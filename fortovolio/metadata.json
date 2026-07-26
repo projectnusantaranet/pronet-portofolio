@@ -1,0 +1,6 @@
+{
+  "name": "PRONET - Company Profile ISP Lokal",
+  "description": "Website Company Profile modern, profesional, dan responsif untuk PRONET (Penyedia Layanan Internet Fiber Optic Lokal).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
